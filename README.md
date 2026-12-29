@@ -5,7 +5,6 @@ Wrapper no invasivo en Python 3 puro para pre-acondicionamiento determinista sob
 `Planner -> PD -> TAAD Eco Wrapper -> Actuator Limits`
 
 - No modifica seguridad funcional certificada ni electrónica crítica.
-- Sin dependencias externas ni referencias a P vs. NP.
 
 ## Archivos
 
