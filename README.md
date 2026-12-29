@@ -40,6 +40,3 @@ salida = aplicar_taad_eco(
     limite_actuador=100.0,
     estado=estado,
 )
-
-
-
