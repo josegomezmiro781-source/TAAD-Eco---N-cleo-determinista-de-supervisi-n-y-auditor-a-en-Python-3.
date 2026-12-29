@@ -27,3 +27,18 @@ Las pruebas de estrés y fallos en MuJoCo se mantienen separadas del núcleo y r
 - Autor: José Gómez Miró
 - Registros: Safe Creative `2612127917406` / `2612125672741`
 - Evaluación inicial sin coste. Uso industrial sujeto a acuerdo (5 % de producción) y modificaciones posteriores fuera de alcance bajo presupuesto aparte.
+
+## Uso rápido
+
+```python
+from taad_eco_wrapper import EstadoWrapper, aplicar_taad_eco
+
+estado = EstadoWrapper()
+salida = aplicar_taad_eco(
+    cmd_pd=25.0,
+    lectura_sensor=24.0,
+    limite_actuador=100.0,
+    estado=estado,
+)
+print(salida)
+
