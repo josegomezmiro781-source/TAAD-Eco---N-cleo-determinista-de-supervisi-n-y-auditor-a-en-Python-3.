@@ -11,19 +11,6 @@ Wrapper no invasivo en Python 3 puro para pre-acondicionamiento determinista sob
 - `taad_eco_wrapper.py` — Estado, resultado y función `aplicar_taad_eco`.
   - SHA-256 de referencia: `34a3bda1c4a762f0bbb6331b3d4f39ed3760e08e29fc346660b7114c8b03fdce`
 
-## Uso rápido
-
-```python
-from taad_eco_wrapper import EstadoWrapper, aplicar_taad_eco
-
-estado = EstadoWrapper()
-salida = aplicar_taad_eco(
-    cmd_pd=25.0,
-    lectura_sensor=24.0,
-    limite_actuador=100.0,
-    estado=estado,
-)
-```
 
 ## Verificación de integridad
 
