@@ -1,4 +1,4 @@
-# TAAD Eco — Núcleo determinista de supervisión y auditoría en Python 3
+⁹# TAAD Eco — Núcleo determinista de supervisión y auditoría en Python 3
 
 Wrapper no invasivo en Python 3 puro para pre-acondicionamiento determinista sobre el lazo de control:
 
@@ -41,4 +41,5 @@ salida = aplicar_taad_eco(
     estado=estado,
 )
 print(salida)
+
 
